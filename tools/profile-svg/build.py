@@ -56,13 +56,12 @@ def shade(key):
     return REDS[1 + hashlib.md5(key.encode()).digest()[0] % (len(REDS) - 1)]
 
 
-FLICK = [(2.3, 0.4), (3.1, 1.7), (3.7, 2.9), (4.3, 0.9), (2.9, 2.2), (5.1, 3.6)]
+RISE = 24
 
 
-def flick(key):
-    """閃爍：約三分之一的格子各自照一種節奏閃，同一格每次畫出來都一樣"""
-    b = hashlib.md5(("f" + key).encode()).digest()
-    return f' class="f{b[1] % len(FLICK)}"' if b[0] % 3 == 0 else ""
+def rise(key):
+    """亮起：每一格分到一個隨機的起始時間，同一格每次畫出來都一樣"""
+    return f' class="d{hashlib.md5(("d" + key).encode()).digest()[0] % RISE}"'
 
 
 def avatar_cells(cols, rows, box):
@@ -92,13 +91,13 @@ def header():
     cell = 5
     cols, rows = 34, 40
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="RuanLuojie">',
-           "<style>@keyframes flick{0%,44%,56%,100%{opacity:1}48%{opacity:.2}52%{opacity:.6}}"
-           + "".join(f".f{k}{{animation:flick {d}s steps(1) {-delay}s infinite}}" for k, (d, delay) in enumerate(FLICK))
-           + "@media (prefers-reduced-motion:reduce){[class^=f]{animation:none}}</style>",
+           "<style>@keyframes rise{from{opacity:0}to{opacity:1}}"
+           + "".join(f".d{k}{{animation:rise .9s ease-out {k * 0.12:.2f}s both}}" for k in range(RISE))
+           + "@media (prefers-reduced-motion:reduce){[class^=d]{animation:none}}</style>",
            f'<rect width="{w}" height="{h}" rx="12" fill="{BG}"/>']
     ax, ay = 34, (h - rows * cell) // 2
     for c, r in avatar_cells(cols, rows, (95, 40, 365, 358)):
-        out.append(f'<rect{flick(f"a{c},{r}")} x="{ax + c * cell}" y="{ay + r * cell}" width="{cell - 1}" height="{cell - 1}" fill="{shade(f"a{c},{r}")}"/>')
+        out.append(f'<rect{rise(f"a{c},{r}")} x="{ax + c * cell}" y="{ay + r * cell}" width="{cell - 1}" height="{cell - 1}" fill="{shade(f"a{c},{r}")}"/>')
     name = "RuanLuojie"
     gc = 8
     nx = 260
@@ -107,7 +106,7 @@ def header():
         for r, line in enumerate(GLYPHS[ch]):
             for c, bit in enumerate(line):
                 if bit == "#":
-                    out.append(f'<rect{flick(f"n{i},{c},{r}")} x="{nx + (i * 6 + c) * gc}" y="{ny + r * gc}" width="{gc - 1}" height="{gc - 1}" fill="{shade(f"n{i},{c},{r}")}"/>')
+                    out.append(f'<rect{rise(f"n{i},{c},{r}")} x="{nx + (i * 6 + c) * gc}" y="{ny + r * gc}" width="{gc - 1}" height="{gc - 1}" fill="{shade(f"n{i},{c},{r}")}"/>')
     out.append("</svg>")
     return "\n".join(out)
 

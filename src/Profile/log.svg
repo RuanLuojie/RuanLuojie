@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="455" viewBox="0 0 380 455" role="img" aria-label="git log of projects">
+<rect width="380" height="455" rx="12" fill="#111114"/>
+<rect x="20" y="23" width="8" height="8" fill="#e0453f"/><text x="36" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e8e8ea">about</text><text x="89" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">git log --graph</text>
+<line x1="26" y1="68" x2="26" y2="406" stroke="#26262b" stroke-width="2"/>
+<text x="44" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">0fc4b73</text>
+<text x="108" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e0453f">(HEAD)</text>
+<text x="164" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e8e8ea">nginx</text>
+<text x="360" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">2026-12</text>
+<text x="44" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">Claude Code plugin marketplace:</text>
+<text x="44" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">ssot, wei, disegno</text>
+<text x="44" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">53f144d</text>
+<text x="108" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e8e8ea">CoBox</text>
+<text x="360" y="148" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">2026-12</text>
+<text x="44" y="169" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">Desktop platform, tools added</text>
+<text x="44" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">one by one</text>
+<text x="44" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">4e1998a</text>
+<text x="108" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e8e8ea">VA_ASCII</text>
+<text x="360" y="224" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">2026-11</text>
+<text x="44" y="245" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">Turns images into ASCII art</text>
+<text x="44" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">d26c747</text>
+<text x="108" y="279" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e8e8ea">Vaeron-web</text>
+<text x="360" y="279" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">2026-05</text>
+<text x="44" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">Vaeron Technology website and</text>
+<text x="44" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">the staff portal Vaeron One</text>
+<text x="44" y="355" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">0212544</text>
+<text x="108" y="355" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e8e8ea">Nova-Software</text>
+<text x="360" y="355" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">2026-05</text>
+<text x="44" y="376" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">WPF desktop software</text>
+<text x="44" y="410" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">035ad4a</text>
+<text x="108" y="410" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e8e8ea">Horizon_Nova</text>
+<text x="360" y="410" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#74747c">2025-07</text>
+<text x="44" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a9a9b0">ASP.NET Core project template</text>
+<rect x="21" y="63" width="10" height="10" fill="#e0453f"/>
+<rect x="22" y="140" width="8" height="8" fill="#111114" stroke="#a62a26" stroke-width="2"/>
+<rect x="22" y="216" width="8" height="8" fill="#111114" stroke="#a62a26" stroke-width="2"/>
+<rect x="22" y="271" width="8" height="8" fill="#111114" stroke="#a62a26" stroke-width="2"/>
+<rect x="22" y="347" width="8" height="8" fill="#111114" stroke="#a62a26" stroke-width="2"/>
+<rect x="22" y="402" width="8" height="8" fill="#111114" stroke="#a62a26" stroke-width="2"/>
+</svg>

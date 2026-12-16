@@ -1,0 +1,16 @@
+GitHub 個人頁：工程師打開 github.com/RuanLuojie 就看到我做過的作品
+- 帳號：RuanLuojie
+- 樣子：深色底，紅色像素風
+- 文字：英文
+- 最上面：左邊是像素頭像（現在 GitHub 上的鹿形電路頭像），右邊是像素字的 RuanLuojie
+- 名字下面一行：曜域科技 Vaeron Technology，全端開發、系統整合、地端部署、長期維運
+- 經歷：照 `git log --graph` 的樣子，一行一個專案，新的在上面；每行是那個專案第一個 commit 的編號、專案名稱和它做什麼、年月
+- 經歷第 1 行：0fc4b73 nginx：Claude Code 外掛市集，ssot、wei、disegno 三個外掛，2026-12
+- 經歷第 2 行：53f144d CoBox：桌面平台，工具一支一支加進去用，2026-12
+- 經歷第 3 行：4e1998a VA_ASCII：把圖片轉成 ASCII 字元畫，2026-11
+- 經歷第 4 行：d26c747 Vaeron-web：曜域科技官網和公司人員的入口網站 Vaeron One，2026-05
+- 經歷第 5 行：0212544 Nova-Software：WPF 桌面軟體，2026-05
+- 經歷第 6 行：035ad4a Horizon_Nova：ASP.NET Core 專案模板，2025-07
+- 技術：照 `ls ~/stack | wc -l` 的樣子，先是技術的數量，下面一格一個圖示和名字：C#、ASP.NET Core、WPF、PostgreSQL、JavaScript、Python、Docker、GitHub Actions、PowerShell、Cloudflare
+- 作品：公開的 repo 一個一行，寫名稱和它做什麼，點了打開那個 repo：RuanLuojie/nginx、RuanLuojie/VA_ASCII、Horizon-Nova/Nova-Software、Horizon-Nova/Horizon_Nova
+- 不寫：機器、網路、伺服器放在哪裡這類內部架構

@@ -46,8 +46,9 @@ STACK = [("C#", "csharp"), ("ASP.NET Core", "dotnet"), ("WPF", "windows"), ("Pos
 ICONS = Path(__file__).resolve().parent / "icons"
 
 PANEL_W = 380
-FONT = 13
-LH = 21
+FONT = 15
+LH = 24
+CH = FONT * 0.6
 
 
 def shade(key):
@@ -103,7 +104,7 @@ def title(y, label, cmd):
     """區塊標題：紅色小方塊、名稱、指令"""
     return (f'<rect x="20" y="{y - 9}" width="8" height="8" fill="{ACCENT}"/>'
             f'<text x="36" y="{y}" font-family="{MONO}" font-size="{FONT}" font-weight="700" fill="{TEXT1}">{label}</text>'
-            f'<text x="{36 + len(label) * 8 + 13}" y="{y}" font-family="{MONO}" font-size="{FONT}" fill="{TEXT3}">{cmd}</text>')
+            f'<text x="{36 + len(label) * CH + 13:.1f}" y="{y}" font-family="{MONO}" font-size="{FONT}" fill="{TEXT3}">{cmd}</text>')
 
 
 def log_height():
@@ -123,10 +124,10 @@ def log(h):
     for i, (sha, repo, desc, date) in enumerate(LOG):
         nodes.append(y - 4)
         out.append(f'<text x="44" y="{y}" font-family="{MONO}" font-size="{FONT}" fill="{TEXT3}">{sha}</text>')
-        x = 44 + 8 * 8
+        x = 44 + 8 * CH
         if i == 0:
             out.append(f'<text x="{x}" y="{y}" font-family="{MONO}" font-size="{FONT}" fill="{ACCENT}">(HEAD)</text>')
-            x += 7 * 8
+            x += 7 * CH
         out.append(f'<text x="{x}" y="{y}" font-family="{MONO}" font-size="{FONT}" font-weight="700" fill="{TEXT1}">{repo}</text>')
         out.append(f'<text x="{PANEL_W - 20}" y="{y}" text-anchor="end" font-family="{MONO}" font-size="{FONT}" fill="{TEXT3}">{date}</text>')
         for j, line in enumerate(desc):
@@ -156,10 +157,10 @@ def stack(h):
         x = 20 + c * (cw + 8)
         y = top + r * th
         out.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{th - 8}" rx="8" fill="none" stroke="{LINE}"/>')
-        ix, iy = x + 13, y + (th - 8) / 2 - 10
+        ix, iy = x + 9, y + (th - 8) / 2 - 9
         d = re.search(r'<path d="([^"]+)"', (ICONS / f"{slug}.svg").read_text(encoding="utf-8")).group(1)
-        out.append(f'<path transform="translate({ix:.1f} {iy:.1f}) scale({20 / 24:.4f})" d="{d}" fill="{TEXT2}"/>')
-        out.append(f'<text x="{ix + 33}" y="{y + (th - 8) / 2 + 5}" font-family="{MONO}" font-size="{FONT}" fill="{TEXT1}">{name}</text>')
+        out.append(f'<path transform="translate({ix:.1f} {iy:.1f}) scale({18 / 24:.4f})" d="{d}" fill="{TEXT2}"/>')
+        out.append(f'<text x="{ix + 26}" y="{y + (th - 8) / 2 + 5}" font-family="{MONO}" font-size="{FONT}" fill="{TEXT1}">{name}</text>')
     out.append("</svg>")
     return "\n".join(out)
 

@@ -60,7 +60,7 @@ RISE = 24
 
 
 def rise(key):
-    """亮起：每一格分到一個隨機的起始時間，同一格每次畫出來都一樣"""
+    """呼吸燈：每一格分到一種隨機的節奏，同一格每次畫出來都一樣"""
     return f' class="d{hashlib.md5(("d" + key).encode()).digest()[0] % RISE}"'
 
 
@@ -91,8 +91,8 @@ def header():
     cell = 5
     cols, rows = 34, 40
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="RuanLuojie">',
-           "<style>@keyframes rise{from{opacity:0}to{opacity:1}}"
-           + "".join(f".d{k}{{animation:rise .9s ease-out {k * 0.12:.2f}s both}}" for k in range(RISE))
+           "<style>@keyframes breathe{0%,100%{opacity:.35}50%{opacity:1}}"
+           + "".join(f".d{k}{{animation:breathe {3 + (k % 6) * 0.6:.1f}s ease-in-out {-((k * 0.37) % (3 + (k % 6) * 0.6)):.2f}s infinite}}" for k in range(RISE))
            + "@media (prefers-reduced-motion:reduce){[class^=d]{animation:none}}</style>",
            f'<rect width="{w}" height="{h}" rx="12" fill="{BG}"/>']
     ax, ay = 34, (h - rows * cell) // 2
